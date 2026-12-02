@@ -1,0 +1,6 @@
+# CN330 Group G01 — Weather CLI
+# ชื่อ-นามสกุล <อีเมล> — รหัสนักศึกษา — หน้าที่
+
+[ชื่อคนที่ 1] <email@example.com> — 66xxxxxxxx — subcommand `list`, subcommand `now` (current weather + compare cities)
+[ชื่อคนที่ 2] <email@example.com> — 66xxxxxxxx — subcommand `forecast` (daily forecast + umbrella advice), Dockerfile / compose.yml
+[ชื่อคนที่ 3] <email@example.com> — 66xxxxxxxx — README.md / AUTHORS, subcommand `air` (air quality)
