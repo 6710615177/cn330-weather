@@ -11,8 +11,10 @@
 """
 from weather_cli.commands import list_cmd
 from weather_cli.commands import now
+from weather_cli.commands import list_cmd, now, forecast
 
 COMMANDS = [
     list_cmd,
     now,
+    forecast,
 ]
