@@ -10,7 +10,9 @@
 เพิ่มคำสั่งใหม่: สร้างไฟล์ แล้วเพิ่มบรรทัด import และชื่อไฟล์ลงใน COMMANDS ด้านล่าง
 """
 from weather_cli.commands import list_cmd
+from weather_cli.commands import now
 
 COMMANDS = [
     list_cmd,
+    now,
 ]
